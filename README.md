@@ -35,8 +35,6 @@ The project references the NIST Cybersecurity Framework 2.0 and its six function
 - Respond
 - Recover
 
-## Project Screenshots
-Add screenshots of the Python source code and final program output here.
 
 ## Project Purpose
 The purpose of this project is to demonstrate how Python can support cybersecurity risk identification, prioritization, and business security planning.
